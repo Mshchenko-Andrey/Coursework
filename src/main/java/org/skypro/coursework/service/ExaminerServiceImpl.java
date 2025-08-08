@@ -41,6 +41,7 @@ public class ExaminerServiceImpl implements ExaminerService {
 
     private void initializeQuestions() {
 
+
         questionService.add("Что такое Java?", "Язык программирования");
         questionService.add("Что такое JVM?", "Виртуальная машина Java");
         questionService.add("Что такое ООП?", "Объектно-ориентированное программирование");
